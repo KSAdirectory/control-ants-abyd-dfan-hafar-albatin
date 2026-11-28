@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksadirectory.github.io/control-ants-abyd-dfan-hafar-albatin/sitemap.xml
